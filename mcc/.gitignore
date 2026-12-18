@@ -1,0 +1,6 @@
+build/
+/mcc
+/fib
+*.o
+*.asm
+a.out
